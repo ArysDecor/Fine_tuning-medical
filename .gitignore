@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-selfcheck.json
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data
+data/raw/
+data/processed/
+
+# Models
+models/
+*.pt
+*.bin
+*.pth
+
+# Logs
+logs/
+*.log
+mlruns/
+
+# IDE
+.idea/
+.vscode/

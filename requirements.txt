@@ -1,0 +1,14 @@
+transformers
+datasets
+accelerate
+peft
+bitsandbytes
+sentence-transformers
+faiss-cpu
+scikit-learn
+pandas
+fastapi
+uvicorn
+gradio
+wandb
+mlflow
